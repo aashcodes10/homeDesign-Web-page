@@ -1,0 +1,112 @@
+
+:root{
+    --secColor: orange;
+}
+
+*{
+    padding:0;
+    margin: 0;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+body{
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+    background: linear-gradient(rgba(0, 0, 0, 0.54), rgba(0,0,0,0.5)), url(bg.jpg)center/cover no-repeat;
+    color: white;
+}
+nav{
+    width: 95%;
+    height: 60px;
+    margin:auto;
+    margin-top: 12px;
+    border-radius: 50px;
+    background: rgba(0, 0, 0, 0.219);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding:0 120px;
+    box-sizing: border-box;
+}
+.logo{
+    color: var(--secColor);
+    /* mix-blend-mode: difference; */
+    font-size: 1.2rem;
+    cursor: pointer;
+}
+.logo:hover{
+    transform: rotate(360deg) scaleX(1.2);
+    transition: all 0.4s;
+}
+.items{
+    display: flex;
+    gap: 30px;
+}
+.items li{
+    list-style: none;
+    position: relative;
+}
+.items li a {
+    text-decoration: none;
+    font-size: 1.1rem;
+    color: white;
+}
+.items li::after{
+    content: '';
+    background-color: var(--secColor);
+    width: 0;
+    height: 3px;
+    position: absolute;
+    bottom: -5px;
+    left: 50%;
+    transition: 0.2s;
+}
+.items li:hover::after{
+    width: 110%;
+left: 0;
+}
+.container{
+    width: 60%;
+    height: 70%;
+    margin: auto;
+text-align: center;
+margin-top: 120px;
+}
+.container h1{
+font-size: 3.6rem;
+/* color:var(--secColor); */
+text-shadow: 2px 3px 5px var(--secColor);
+}
+.container p{
+    margin: 28px;
+    font-size: 1.2rem;
+    margin: 20px 3px;
+}
+.btns button{
+    position: relative;
+    padding:9px 18px;
+    border: 2px solid var(--secColor);
+    background: transparent;
+    border-radius: 40px;
+    margin: 5px 15px;
+    font-size: 1.2rem;
+    color: white;
+    cursor: pointer;
+}
+.btns button span{
+    position: absolute;
+    width: 0%;
+    height: 100%;
+    left: 0;
+    top: 0;
+    border-radius: 40px;
+    background: var(--secColor) ;
+    transition: 0.5s;
+    z-index: -1;
+}
+.btns button:hover span{
+    width: 100%;
+}
+.btns button:hover{
+    border: none;
+}
